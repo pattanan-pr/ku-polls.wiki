@@ -8,7 +8,7 @@
 2.
 3.
 
-##Acceptance criteria
+## Acceptance criteria
 
 1.
 2.
