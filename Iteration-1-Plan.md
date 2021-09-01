@@ -4,10 +4,10 @@ A functional web application for creating polls, Have a setting for automatic st
 
 ## Feature
 
-1.Survey or poll can specify starting/ending dates.
-2.Allows visitor to see the results of a poll or survey.
-3.Visitor can submit a choice on poll items, and view or modify one’s choice any time during the polling period.
-4.Visitor can submit new choices if the form settings are set to allow it.
+1. Survey or poll can specify starting/ending dates.
+2. Allows visitor to see the results of a poll or survey.
+3. Visitor can submit a choice on poll items, and view or modify one’s choice any time during the polling period.
+4. Visitor can submit new choices if the form settings are set to allow it.
 
 ## Acceptance criteria
 
